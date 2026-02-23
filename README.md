@@ -48,19 +48,23 @@ Organizations often face:
 ##  Project Screenshots
 - Agentforce conversation
   <img width="1350" height="535" alt="image" src="https://github.com/user-attachments/assets/19a8accc-eaeb-4167-acfa-48a4fe87c4fd" />
-
+ ---
+ 
 - Autolaunched Flow
   <img width="1350" height="470" alt="image" src="https://github.com/user-attachments/assets/1a07bfaa-95e0-4445-9a67-a177078d6797" />
+---
 
 - Record-triggered Flow
- <img width="1359" height="576" alt="image" src="https://github.com/user-attachments/assets/9df18e42-4cb7-44ae-b557-0b85e12d3876" />
+  <img width="1359" height="576" alt="image" src="https://github.com/user-attachments/assets/9df18e42-4cb7-44ae-b557-0b85e12d3876" />
+---
 
 - Lead assignment result
-- <img width="1355" height="565" alt="image" src="https://github.com/user-attachments/assets/7ff8a17d-50c7-4141-901d-b22a0b524c53" />
+  <img width="1355" height="565" alt="image" src="https://github.com/user-attachments/assets/7ff8a17d-50c7-4141-901d-b22a0b524c53" />
+---
 
 - Dashboard view
   <img width="1359" height="541" alt="image" src="https://github.com/user-attachments/assets/e5c6ea5b-1d9f-46ce-b768-4ba8d8584ac3" />
-
+---
 
 ## Technologies Used
 
